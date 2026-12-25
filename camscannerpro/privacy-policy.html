@@ -72,16 +72,17 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
   <article id="policy-en" lang="en" dir="ltr">
     <header>
       <h1>Privacy Policy</h1>
-      <p class="dates">Effective date: November 12, 2026 · Applies to the Cam Scanner Pro Android app (package <code>com.camscannerpro.app</code>)</p>
+      <p class="dates">Effective date: December 25, 2026 · Applies to the Cam Scanner Pro Android app (package <code>com.truework.camscannerpro</code>)</p>
     </header>
 
     <div class="summary">
       <h2>In short</h2>
       <ul>
         <li>Your documents, photos and scanned text stay on your phone. We never upload them to any server.</li>
-        <li>There is no account, no sign-in, no ads and no analytics in the app.</li>
-        <li>We do not collect, sell or share your personal data.</li>
-        <li>The app uses the internet only to download language data for text recognition and translation.</li>
+        <li>There is no account and no sign-in.</li>
+        <li>The app shows ads from Google AdMob, which collects some device data, such as the advertising ID. Your documents are never used for ads. A one-time purchase removes the ads.</li>
+        <li>We do not run our own servers or keep any data about you.</li>
+        <li>The app uses the internet to download language data, show ads and handle the optional purchase.</li>
       </ul>
     </div>
 
@@ -92,7 +93,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
 
     <section>
       <h2>2. Information the app handles on your device</h2>
-      <p>To do its job, the app works with the following information. All of it is processed and stored only on your device:</p>
+      <p>To do its job, the app works with the following information. We process and store it on your device:</p>
       <ul>
         <li><b>Documents and images</b> that you scan with the camera or import from your device, and the files the app creates from them (PDF, Word, Excel, PowerPoint, text and image files).</li>
         <li><b>Camera images</b>, used only while you are scanning a document, ID card, QR code or ID photo.</li>
@@ -101,21 +102,23 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
         <li><b>Settings</b> such as theme, language and text recognition language.</li>
         <li><b>Passwords</b> you type to lock or unlock a PDF are used only for that operation and are not stored.</li>
       </ul>
-      <p>We do not collect your name, email address, phone number, contacts, location, or device identifiers.</p>
+      <p>We do not collect your name, email address, phone number or contacts. The ads in the app are a separate matter: see section 6 for the data Google AdMob collects.</p>
     </section>
 
     <section>
       <h2>3. Permissions</h2>
       <ul>
         <li><b>Camera</b>: to scan documents, cards, QR codes and ID photos. You can deny or revoke it at any time in Android settings; the rest of the app keeps working.</li>
-        <li><b>Internet</b>: only to download language data (see section 4).</li>
+        <li><b>Internet</b> and <b>network state</b>: to download language data (section 4), show ads (section 6) and handle the optional purchase (section 7).</li>
+        <li><b>Advertising ID</b>: used by Google AdMob to show and measure ads (section 6).</li>
+        <li><b>Google Play billing</b>: for the optional "Remove ads" purchase (section 7).</li>
       </ul>
       <p>The app does not ask for access to all your files. When you import a file, you choose it in Android's file or photo picker, and the app receives only that file.</p>
     </section>
 
     <section>
       <h2>4. Internet use</h2>
-      <p>The app connects to the internet only to download data it needs to work offline afterwards:</p>
+      <p>Apart from ads (section 6) and the optional purchase (section 7), the app connects to the internet to download data it needs to work offline afterwards:</p>
       <ul>
         <li><b>Text recognition language files</b> (Arabic and English Tesseract data) from GitHub (github.com), the first time you use that language.</li>
         <li><b>Translation language models</b> from Google, through Google's ML Kit, the first time you translate into or from a language.</li>
@@ -130,33 +133,57 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
     </section>
 
     <section>
-      <h2>6. Sharing</h2>
-      <p>We do not share your information with anyone. Files leave the app only when you choose to send them: when you share a file, print it, save it to your device, or save an image to your gallery (in Pictures/CamScannerPro). In those cases Android sends the file to the app or place you pick, and that app's own privacy policy applies.</p>
+      <h2>6. Ads</h2>
+      <p>The free version shows banner ads from Google AdMob. To show ads, measure them and prevent fraud, Google's ad software in the app collects and shares:</p>
+      <ul>
+        <li><b>Device identifiers</b>, such as the Android advertising ID and app set ID.</li>
+        <li><b>IP address</b>, which can be used to estimate your general location.</li>
+        <li><b>Interactions with the app and its ads</b>, such as app launches, ad views and taps.</li>
+        <li><b>Diagnostic information</b>, such as device type, performance and crash data of the ad software.</li>
+      </ul>
+      <p>AdMob never receives your documents, photos or recognized text. Google and its advertising partners may use the data above for personalized ads where the law and your choices allow it. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+      <p><b>Your choices:</b></p>
+      <ul>
+        <li>Where the law requires it, such as in the European Economic Area and the UK, a Google consent form asks for your choice before ads are requested. You can change it later in the app under Settings, Ad privacy options.</li>
+        <li>You can reset or delete your advertising ID in Android settings, under Privacy, Ads.</li>
+        <li>You can remove the ads with a one-time purchase (section 7). After it, the app no longer starts the ad software the next time it opens.</li>
+      </ul>
     </section>
 
     <section>
-      <h2>7. Storage and deletion</h2>
+      <h2>7. Purchases</h2>
+      <p>"Remove ads" is an optional one-time purchase handled by Google Play. We never see your card or payment details. The app asks Google Play whether your account owns the purchase and keeps only that yes-or-no answer on your device. Google's handling of the payment is covered by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>8. Sharing</h2>
+      <p>Apart from the data Google AdMob collects for ads (section 6), we do not share your information with anyone. Files leave the app only when you choose to send them: when you share a file, print it, save it to your device, or save an image to your gallery (in Pictures/CamScannerPro). In those cases Android sends the file to the app or place you pick, and that app's own privacy policy applies.</p>
+    </section>
+
+    <section>
+      <h2>9. Storage and deletion</h2>
       <p>Your documents are stored in the app's private storage on your device. They stay there until you delete them in the app. Uninstalling the app, or clearing its data in Android settings, deletes all documents, the QR history and settings. Images you saved to your gallery and files you saved elsewhere stay until you delete them there.</p>
+      <p>If you have turned on Android's backup, Android may include the app's files and settings in the backup kept in your own Google account. We have no access to it, and you can turn it off in Android settings.</p>
       <p>Because we do not hold any of your data on a server, there is nothing for us to access, export or delete on your behalf.</p>
     </section>
 
     <section>
-      <h2>8. Security</h2>
+      <h2>10. Security</h2>
       <p>Your files are kept in storage that other apps cannot read. Downloads use encrypted HTTPS connections. You can also protect a PDF with a password using the Lock tool.</p>
     </section>
 
     <section>
-      <h2>9. Children</h2>
-      <p>The app is not directed at children under 13, and it does not knowingly collect personal information from anyone, including children.</p>
+      <h2>11. Children</h2>
+      <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
     </section>
 
     <section>
-      <h2>10. Changes to this policy</h2>
+      <h2>12. Changes to this policy</h2>
       <p>If we change how the app handles information, we will update this page and its effective date before the change takes effect.</p>
     </section>
 
     <section>
-      <h2>11. Contact</h2>
+      <h2>13. Contact</h2>
       <div class="contact">
         <p>Questions or requests about this policy:</p>
         <p class="email">mohabmahmoud369@gmail.com</p>
@@ -168,16 +195,17 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
   <article id="policy-ar" lang="ar" dir="rtl" hidden>
     <header>
       <h1>سياسة الخصوصية</h1>
-      <p class="dates">تاريخ السريان: 12 نوفمبر 2026 · تنطبق على تطبيق Cam Scanner Pro لنظام Android (الحزمة <code>com.camscannerpro.app</code>)</p>
+      <p class="dates">تاريخ السريان: 25 ديسمبر 2026 · تنطبق على تطبيق Cam Scanner Pro لنظام Android (الحزمة <code>com.truework.camscannerpro</code>)</p>
     </header>
 
     <div class="summary">
       <h2>باختصار</h2>
       <ul>
         <li>مستنداتك وصورك والنصوص الممسوحة تبقى على هاتفك، ولا نرفعها إلى أي خادم.</li>
-        <li>لا يوجد في التطبيق حساب أو تسجيل دخول أو إعلانات أو أدوات تحليل.</li>
-        <li>لا نجمع بياناتك الشخصية ولا نبيعها ولا نشاركها.</li>
-        <li>يستخدم التطبيق الإنترنت فقط لتنزيل بيانات اللغة الخاصة بالتعرف على النص والترجمة.</li>
+        <li>لا يوجد في التطبيق حساب أو تسجيل دخول.</li>
+        <li>يعرض التطبيق إعلانات من Google AdMob، التي تجمع بعض بيانات الجهاز مثل معرّف الإعلانات. لا تُستخدم مستنداتك في الإعلانات أبدًا، ويمكن إزالة الإعلانات بعملية شراء لمرة واحدة.</li>
+        <li>ليس لدينا خوادم خاصة بنا ولا نحتفظ بأي بيانات عنك.</li>
+        <li>يستخدم التطبيق الإنترنت لتنزيل بيانات اللغة وعرض الإعلانات وإتمام عملية الشراء الاختيارية.</li>
       </ul>
     </div>
 
@@ -188,7 +216,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
 
     <section>
       <h2>2. المعلومات التي يتعامل معها التطبيق على جهازك</h2>
-      <p>يتعامل التطبيق مع المعلومات التالية لأداء وظيفته، وتتم معالجتها وتخزينها كلها على جهازك فقط:</p>
+      <p>يتعامل التطبيق مع المعلومات التالية لأداء وظيفته، ونعالجها ونخزّنها على جهازك:</p>
       <ul>
         <li><b>المستندات والصور</b> التي تمسحها بالكاميرا أو تستوردها من جهازك، والملفات التي ينشئها التطبيق منها (PDF وWord وExcel وPowerPoint والنصوص والصور).</li>
         <li><b>صور الكاميرا</b>، وتُستخدم فقط أثناء مسح مستند أو بطاقة أو رمز QR أو التقاط صورة شخصية رسمية.</li>
@@ -197,21 +225,23 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
         <li><b>الإعدادات</b> مثل السمة واللغة ولغة التعرف على النص.</li>
         <li><b>كلمات المرور</b> التي تكتبها لقفل ملف PDF أو فتحه تُستخدم لهذه العملية فقط ولا يتم حفظها.</li>
       </ul>
-      <p>لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك أو موقعك أو معرّفات جهازك.</p>
+      <p>لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك. أما الإعلانات داخل التطبيق فلها وضع مختلف: راجع البند 6 لمعرفة البيانات التي تجمعها Google AdMob.</p>
     </section>
 
     <section>
       <h2>3. الأذونات</h2>
       <ul>
         <li><b>الكاميرا</b>: لمسح المستندات والبطاقات ورموز QR والصور الشخصية الرسمية. يمكنك رفض الإذن أو إلغاؤه في أي وقت من إعدادات Android، وباقي التطبيق يظل يعمل.</li>
-        <li><b>الإنترنت</b>: فقط لتنزيل بيانات اللغة (انظر البند 4).</li>
+        <li><b>الإنترنت</b> و<b>حالة الشبكة</b>: لتنزيل بيانات اللغة (البند 4) وعرض الإعلانات (البند 6) وإتمام الشراء الاختياري (البند 7).</li>
+        <li><b>معرّف الإعلانات</b>: تستخدمه Google AdMob لعرض الإعلانات وقياسها (البند 6).</li>
+        <li><b>الدفع عبر Google Play</b>: لعملية شراء "إزالة الإعلانات" الاختيارية (البند 7).</li>
       </ul>
       <p>لا يطلب التطبيق الوصول إلى كل ملفاتك. عند استيراد ملف، تختاره أنت من أداة اختيار الملفات أو الصور في Android، ولا يحصل التطبيق إلا على هذا الملف.</p>
     </section>
 
     <section>
       <h2>4. استخدام الإنترنت</h2>
-      <p>يتصل التطبيق بالإنترنت فقط لتنزيل بيانات يحتاجها ليعمل بعد ذلك دون اتصال:</p>
+      <p>بخلاف الإعلانات (البند 6) والشراء الاختياري (البند 7)، يتصل التطبيق بالإنترنت لتنزيل بيانات يحتاجها ليعمل بعد ذلك دون اتصال:</p>
       <ul>
         <li><b>ملفات لغات التعرف على النص</b> (بيانات Tesseract للعربية والإنجليزية) من GitHub (github.com)، عند استخدام اللغة لأول مرة.</li>
         <li><b>نماذج لغات الترجمة</b> من Google عبر ML Kit، عند الترجمة من لغة أو إليها لأول مرة.</li>
@@ -226,33 +256,57 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
     </section>
 
     <section>
-      <h2>6. المشاركة</h2>
-      <p>لا نشارك معلوماتك مع أي جهة. لا تخرج الملفات من التطبيق إلا عندما تختار أنت ذلك: عند مشاركة ملف أو طباعته أو حفظه على جهازك أو حفظ صورة في المعرض (في Pictures/CamScannerPro). في هذه الحالات يرسل Android الملف إلى التطبيق أو المكان الذي تختاره، وتنطبق سياسة خصوصية ذلك التطبيق.</p>
+      <h2>6. الإعلانات</h2>
+      <p>تعرض النسخة المجانية إعلانات بانر من Google AdMob. ولعرض الإعلانات وقياسها ومنع الاحتيال، تجمع برمجيات Google الإعلانية داخل التطبيق البيانات التالية وتشاركها:</p>
+      <ul>
+        <li><b>معرّفات الجهاز</b>، مثل معرّف الإعلانات في Android ومعرّف مجموعة التطبيقات.</li>
+        <li><b>عنوان IP</b>، ويمكن استخدامه لتقدير موقعك العام.</li>
+        <li><b>التفاعل مع التطبيق وإعلاناته</b>، مثل مرات فتح التطبيق ومشاهدة الإعلانات والضغط عليها.</li>
+        <li><b>معلومات تشخيصية</b>، مثل نوع الجهاز وأداء البرمجيات الإعلانية وأعطالها.</li>
+      </ul>
+      <p>لا تحصل AdMob أبدًا على مستنداتك أو صورك أو النصوص المستخرجة. وقد تستخدم Google وشركاؤها الإعلانيون البيانات المذكورة لعرض إعلانات مخصصة حيث يسمح القانون واختياراتك بذلك. راجع <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">كيف تستخدم Google المعلومات من التطبيقات التي تستخدم خدماتها</a>.</p>
+      <p><b>اختياراتك:</b></p>
+      <ul>
+        <li>حيث يتطلب القانون ذلك، كما في المنطقة الاقتصادية الأوروبية والمملكة المتحدة، يظهر نموذج موافقة من Google قبل طلب الإعلانات. ويمكنك تغيير اختيارك لاحقًا من الإعدادات، خيارات خصوصية الإعلانات.</li>
+        <li>يمكنك إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات Android، قسم الخصوصية ثم الإعلانات.</li>
+        <li>يمكنك إزالة الإعلانات بعملية شراء لمرة واحدة (البند 7). وبعدها لا يشغّل التطبيق البرمجيات الإعلانية بدءًا من المرة التالية التي تفتحه فيها.</li>
+      </ul>
     </section>
 
     <section>
-      <h2>7. التخزين والحذف</h2>
+      <h2>7. المشتريات</h2>
+      <p>"إزالة الإعلانات" عملية شراء اختيارية لمرة واحدة تتم عبر Google Play. لا نطّلع أبدًا على بيانات بطاقتك أو الدفع. يسأل التطبيق Google Play إن كان حسابك يملك عملية الشراء، ويحتفظ بهذه الإجابة فقط (نعم أو لا) على جهازك. وتخضع معالجة Google للدفع إلى <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>.</p>
+    </section>
+
+    <section>
+      <h2>8. المشاركة</h2>
+      <p>بخلاف البيانات التي تجمعها Google AdMob للإعلانات (البند 6)، لا نشارك معلوماتك مع أي جهة. لا تخرج الملفات من التطبيق إلا عندما تختار أنت ذلك: عند مشاركة ملف أو طباعته أو حفظه على جهازك أو حفظ صورة في المعرض (في Pictures/CamScannerPro). في هذه الحالات يرسل Android الملف إلى التطبيق أو المكان الذي تختاره، وتنطبق سياسة خصوصية ذلك التطبيق.</p>
+    </section>
+
+    <section>
+      <h2>9. التخزين والحذف</h2>
       <p>تُحفظ مستنداتك في مساحة التخزين الخاصة بالتطبيق على جهازك، وتبقى هناك حتى تحذفها من داخل التطبيق. حذف التطبيق أو مسح بياناته من إعدادات Android يحذف كل المستندات وسجل رموز QR والإعدادات. أما الصور التي حفظتها في المعرض والملفات التي حفظتها في مكان آخر فتبقى حتى تحذفها من هناك.</p>
+      <p>إذا كانت ميزة النسخ الاحتياطي في Android مفعّلة، فقد يضيف Android ملفات التطبيق وإعداداته إلى النسخة الاحتياطية المحفوظة في حساب Google الخاص بك. لا يمكننا الوصول إليها، ويمكنك إيقافها من إعدادات Android.</p>
       <p>ولأننا لا نحتفظ بأي من بياناتك على خادم، فلا يوجد ما نصل إليه أو نصدّره أو نحذفه نيابة عنك.</p>
     </section>
 
     <section>
-      <h2>8. الأمان</h2>
+      <h2>10. الأمان</h2>
       <p>تُحفظ ملفاتك في مساحة تخزين لا تستطيع التطبيقات الأخرى قراءتها، وتتم التنزيلات عبر اتصالات HTTPS مشفرة. ويمكنك أيضًا حماية ملف PDF بكلمة مرور باستخدام أداة القفل.</p>
     </section>
 
     <section>
-      <h2>9. الأطفال</h2>
-      <p>التطبيق غير موجّه للأطفال دون 13 عامًا، ولا يجمع عن قصد معلومات شخصية من أي شخص، بما في ذلك الأطفال.</p>
+      <h2>11. الأطفال</h2>
+      <p>التطبيق غير موجّه للأطفال دون 13 عامًا، ولا نجمع عن قصد معلومات شخصية من الأطفال.</p>
     </section>
 
     <section>
-      <h2>10. التغييرات على هذه السياسة</h2>
+      <h2>12. التغييرات على هذه السياسة</h2>
       <p>إذا غيّرنا طريقة تعامل التطبيق مع المعلومات، سنحدّث هذه الصفحة وتاريخ سريانها قبل أن يبدأ التغيير.</p>
     </section>
 
     <section>
-      <h2>11. التواصل</h2>
+      <h2>13. التواصل</h2>
       <div class="contact">
         <p>للأسئلة أو الطلبات المتعلقة بهذه السياسة:</p>
         <p class="email" dir="ltr">mohabmahmoud369@gmail.com</p>
